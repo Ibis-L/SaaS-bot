@@ -30,7 +30,7 @@ We used LangGraph instead because here our workflow is not linear but have a lot
 We use **Gemini 1.5 Flash** due to its fast inference and excellent support for Native Structured Output via Pydantic schemas, essential for robust intent classification and context extraction (Name, Email, Platform). 
 
 **State Management** is handled natively by `LangGraph` using `AgentState` (a `TypedDict`) combined with the `MemorySaver` checkpointer. By persisting the graph state attached to a unique `thread_id` generated per user session, the system efficiently maintains conversation memory spanning multiple interaction turns.
-
+The Graph State serves as the persistent shared memory that coordinates the AutoStream agent's logic across its lifecycle. Central to this is the messages field, which maintains a chronological conversation history to provide the LLM with necessary context. The intent variable acts as a routing signal, updated by the classification node to determine the execution path via conditional edges. For data collection, specialized fields like lead_name, lead_email, and lead_platform store extracted entities; the agent dynamically checks these to identify missing information or trigger a final confirmation. Finally, the tool_triggered boolean serves as a state-based flag, ensuring that external actions like lead capture are only executed once all requirements are met.
 
 
 
