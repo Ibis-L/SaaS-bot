@@ -5,7 +5,7 @@
     --primary: #45f3ff;
     --text-main: #ffffff;
     --text-muted: #a0a5b5;
-    --user-msg-bg: linear-gradient(135deg, #1f4037 0%, #99f2c8 100%);
+    --user-msg-bg: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
     --ai-msg-bg: rgba(255, 255, 255, 0.08);
 }
 
@@ -52,7 +52,7 @@ body {
     height: 85vh;
     background: var(--glass-bg);
     border: 1px solid var(--glass-border);
-    border-radius: 24px;
+    border-radius: 0;
     display: flex;
     flex-direction: column;
     box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
@@ -124,7 +124,7 @@ body {
 .message {
     max-width: 85%;
     padding: 14px 18px;
-    border-radius: 16px;
+    border-radius: 0;
     font-size: 0.95rem;
     line-height: 1.6;
     animation: fadeIn 0.3s ease-out;
@@ -139,16 +139,16 @@ body {
 .ai-message {
     background: var(--ai-msg-bg);
     align-self: flex-start;
-    border-bottom-left-radius: 4px;
+    border-bottom-left-radius: 0;
     border: 1px solid rgba(255,255,255,0.05);
 }
 
 .user-message {
     background: var(--user-msg-bg);
-    color: #0b0c10;
+    color: #ffffff;
     font-weight: 500;
     align-self: flex-end;
-    border-bottom-right-radius: 4px;
+    border-bottom-right-radius: 0;
 }
 
 .chat-input-container {
@@ -163,7 +163,7 @@ body {
     flex: 1;
     background: rgba(255, 255, 255, 0.06);
     border: 1px solid var(--glass-border);
-    border-radius: 14px;
+    border-radius: 0;
     padding: 14px 18px;
     color: var(--text-main);
     font-size: 0.95rem;
