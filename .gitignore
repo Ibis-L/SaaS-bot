@@ -1,0 +1,23 @@
+# Test scripts created during debugging
+test_agent.py
+test_google_api.py
+test_requests.py
+list_models.py
+print_models.py
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Project specifics
+chroma_db/
